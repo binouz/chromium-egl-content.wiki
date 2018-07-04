@@ -2,7 +2,7 @@ Chromium EGL Content
 ====================
 
 * [[Presentation|presentation]]
-* [[Build instructions|build_instructions]]
+* [[Build instructions|Build Instructions]]
 * [[API|api]]
   * [[Globale namespace|namespace]]
   * [[MainDelegate|maindelegate]]
