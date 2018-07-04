@@ -1,4 +1,4 @@
 * Add API documentation
-* Extend API for launcher
+* Add V8 Javascript injection and binding support
 * Add Media Support
 * Implement tests
